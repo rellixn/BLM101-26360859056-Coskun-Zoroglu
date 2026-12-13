@@ -6,8 +6,8 @@ BLM101 Bilgisayar Mühendisliğine Giriş dersi dönem projesi
 
 | | |
 |---|---|
-| **Ad Soyad** | [Ad Soyad] |
-| **Öğrenci No** | [Öğrenci No] |
+| **Ad Soyad** | [Coşkun Zoroğlu] |
+| **Öğrenci No** | [26360859056] |
 | **Ders** | BLM101 Bilgisayar Mühendisliğine Giriş |
 | **Üniversite / Bölüm** | Bursa Teknik Üniversitesi, Bilgisayar Mühendisliği |
 
