@@ -173,15 +173,4 @@ else:                                   # 2. renk (zemin)
 |-----------------|-----------------|
 | ![Almanya](ornekler/almanya.png) | ![Japonya](ornekler/japonya.png) |
 
-## Gereksinimlerin Karşılanması
 
-- [x] Kullanıcıya desen seçenekleri sunulur (5 desen; satranç, çizgili ve gradyan zorunlu olanlardır)
-- [x] Kullanıcıdan görsel boyutu ve RGB renk değerleri alınır
-- [x] `.ppm` dosyası oluşturulur: başlık satırları (`P3`, genişlik, yükseklik, `255`) ve ardışık döngülerle piksel değerleri yazılır
-- [x] Dosya açıldığında seçilen desen görsel olarak görünür
-- [x] Kod fonksiyonlarla modüler tutulmuş, kod blokları yorum satırlarıyla açıklanmıştır
-- [x] Hatalı girdiler program çökmeden yakalanır
-
-## Geliştirme Fikirleri
-
-- [Buraya kendi fikirlerini yaz]
