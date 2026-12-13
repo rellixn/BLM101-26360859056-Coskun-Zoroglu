@@ -6,8 +6,8 @@ BLM101 Bilgisayar Mühendisliğine Giriş dersi dönem projesi
 
 | | |
 |---|---|
-| **Ad Soyad** | [Coşkun Zoroğlu] |
-| **Öğrenci No** | [26360859056] |
+| **Ad Soyad** | Coşkun Zoroğlu |
+| **Öğrenci No** | 26360859056 |
 | **Ders** | BLM101 Bilgisayar Mühendisliğine Giriş |
 | **Üniversite / Bölüm** | Bursa Teknik Üniversitesi, Bilgisayar Mühendisliği |
 
@@ -22,8 +22,8 @@ Program, kullanıcının seçtiği desene, boyuta ve renklere göre tamamen kodl
 ## Repo İçeriği
 
 ```
-BLM101_OgrenciNo_AdSoyad/
-├── src/
+BLM101_26360859056_Coskun_Zoroglu/
+├── kodlar/
 │   └── proje.py        # Python kaynak kodu
 ├── ornekler/           # Örnek çıktıların PNG görselleri (isteğe bağlı)
 ├── sunum.pdf           # Konu anlatım sunumu
@@ -40,7 +40,7 @@ BLM101_OgrenciNo_AdSoyad/
 **Çalıştırma**
 
 ```bash
-python src/proje.py
+python kodlar/proje.py
 ```
 
 Program çalıştığı klasöre `gorsel.ppm` adlı dosyayı yazar. Her yeni görselde aynı dosyanın üzerine yazılır, bu yüzden saklamak istediğin çıktıyı yeniden adlandır veya başka klasöre kopyala.
